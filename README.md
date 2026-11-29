@@ -12,6 +12,7 @@
 | [0058-length-of-last-word](https://github.com/naviflexx/LeetCode/tree/master/0058-length-of-last-word) |
 | [0139-word-break](https://github.com/naviflexx/LeetCode/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/naviflexx/LeetCode/tree/master/0242-valid-anagram) |
+| [0709-to-lower-case](https://github.com/naviflexx/LeetCode/tree/master/0709-to-lower-case) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/naviflexx/LeetCode/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1768-merge-strings-alternately](https://github.com/naviflexx/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1796-second-largest-digit-in-a-string](https://github.com/naviflexx/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
