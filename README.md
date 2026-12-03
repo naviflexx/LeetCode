@@ -198,6 +198,7 @@
 | [1672-richest-customer-wealth](https://github.com/naviflexx/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/naviflexx/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1701-average-waiting-time](https://github.com/naviflexx/LeetCode/tree/master/1701-average-waiting-time) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/naviflexx/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1833-maximum-ice-cream-bars](https://github.com/naviflexx/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [1929-concatenation-of-array](https://github.com/naviflexx/LeetCode/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/naviflexx/LeetCode/tree/master/1991-find-the-middle-index-in-array) |
@@ -248,6 +249,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/naviflexx/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/naviflexx/LeetCode/tree/master/0139-word-break) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/naviflexx/LeetCode/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/naviflexx/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Binary Search
 |  |
 | ------- |
