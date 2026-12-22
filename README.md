@@ -282,6 +282,7 @@
 | [0162-find-peak-element](https://github.com/naviflexx/LeetCode/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/naviflexx/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/naviflexx/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/naviflexx/LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/naviflexx/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/naviflexx/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/naviflexx/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -469,4 +470,8 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/naviflexx/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/naviflexx/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
